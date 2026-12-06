@@ -5,7 +5,7 @@
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-4-6"
   },
   "model": "claude-sonnet-5-5",
-  "hooks": {},
+  "hooks": {"SessionStart":[{"matcher":"^(startup|resume|clear|compact|fork)$","hooks":[{"type":"command","command":"bash '/Users/tbeijen01/.claude/hooks/herdr-agent-state.sh' session","timeout":10}]}]},
   "statusLine": {
     "type": "command",
     "command": "bash ~/.claude/statusline-command.sh"
