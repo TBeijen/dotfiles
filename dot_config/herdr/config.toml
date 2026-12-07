@@ -1,0 +1,16 @@
+onboarding = false
+
+[theme]
+name = "one-dark"
+auto_switch = false
+
+[session]
+# Might start w/o sandbox otherwise
+resume_agents_on_restore = false
+
+[worktrees]
+directory = "~/projects/worktrees"
+
+[keys]
+next_tab     = ["prefix+n", "ctrl+backtick"]
+previous_tab = ["prefix+p", "ctrl+shift+backtick"]
